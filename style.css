@@ -1,0 +1,125 @@
+
+*{
+    margin: 0;
+}
+
+
+/* common colore */
+.comon-colore{
+    color: #E9B44C;
+}
+
+.container{
+    max-width:1000px;
+    margin: auto;
+}
+
+.comon-btn{
+background-color: #E9B44C ;
+border-radius: 18px;
+transition: 0.3s;
+padding: 8px;
+font-weight: bolder;
+border: none;
+}
+.comon-btn:hover{
+transform: scale(1.1);
+    cursor: pointer;
+}
+
+
+/* common colore end */
+
+nav{
+    background-color: #2E2622;
+}
+
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+
+}
+
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 15px;
+   
+}
+ul li a{
+    text-decoration: none;
+ color: white;
+ transition: 0.3s;
+}
+
+ul li:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+    
+}
+
+header{
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)),
+ url('./image/bg-image.avif');
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    color: white;
+    text-align: center;
+    gap: ;
+}
+
+.header-content .p-one{
+  margin-bottom: 15px; 
+  font-size: 10px; 
+  letter-spacing: 5px;
+}
+.header-content h2{
+  margin-bottom: 15px;  
+}
+.header-content p{
+  margin-bottom: 15px;  
+}
+
+ header div a{
+    text-decoration: none;
+ color: rgb(0, 0, 0);
+ }
+
+ /* main part one */
+
+ .part-one{
+   
+margin-top: 50px;
+display: flex;
+align-items: center;
+gap: 40px;
+ }
+
+
+ main section .main-right h2{
+    margin-bottom: 20px;
+ }
+ main section .main-right a{
+    text-decoration: none;
+    font-size: bold;
+    outline: none;
+ }
+ main section .main-right p{
+    margin-bottom: 20px;
+    font-size: 13px;
+ }
+
+ /* main part one end */
+ /* main part two*/
+
+
+ 
+ /* main part two end */
